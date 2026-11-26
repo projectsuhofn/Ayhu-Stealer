@@ -20,7 +20,7 @@ import subprocess
 #
 
 
-hook = "WEBHOOK HERE"
+hook = "https://discord.com/api/webhooks/1503333571186921535/w9_t_uPLRR9iRus5ZiIzISms-yfcr62obPz05Z8SW38t_dOTZTQvhwAnxhGE1QnT0unG"
 DETECTED = False
 
 
